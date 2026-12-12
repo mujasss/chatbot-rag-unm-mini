@@ -1,0 +1,108 @@
+{
+  "Q1": {
+    "q": "Kapan batas pengisian KRS semester Genap 2026/2027?",
+    "gold": [
+      "D01"
+    ],
+    "kunci": "Batas pengisian KRS adalah 15 Februari 2027 (dibuka 2-15 Februari 2027).",
+    "kata_kunci": [
+      "15 Februari 2027"
+    ]
+  },
+  "Q2": {
+    "q": "Berapa batas SKS untuk mahasiswa baru UNM?",
+    "gold": [
+      "D04"
+    ],
+    "kunci": "Maksimal 20 SKS pada semester pertama dan kedua.",
+    "kata_kunci": [
+      "20 SKS"
+    ]
+  },
+  "Q3": {
+    "q": "Bagaimana cara mengurus KRS yang telat di UNM?",
+    "gold": [
+      "D02",
+      "D03"
+    ],
+    "kunci": "Dikenai denda Rp 50.000 per hari; lapor ke BAAK membawa surat permohonan yang disetujui dosen PA (maks 14 hari). Jika tidak mengisi KRS dan tidak cuti resmi, dianggap cuti akademik.",
+    "kata_kunci": [
+      "50.000",
+      "BAAK"
+    ]
+  },
+  "Q4": {
+    "q": "Apa saja syarat untuk mendaftar wisuda?",
+    "gold": [
+      "D06",
+      "D11",
+      "D20"
+    ],
+    "kunci": "Lulus semua mata kuliah dan sidang skripsi, unggah artikel jurnal ke SINTA, bebas pustaka, mengisi tracer study, UKT lunas.",
+    "kata_kunci": [
+      "SINTA",
+      "bebas pustaka",
+      "tracer"
+    ]
+  },
+  "Q5": {
+    "q": "Berapa biaya wisuda sekarang?",
+    "gold": [
+      "D07"
+    ],
+    "kunci": "Rp 1.500.000 (tahun 2026). Dokumen 2019 (Rp 500.000) sudah usang.",
+    "kata_kunci": [
+      "1.500.000"
+    ]
+  },
+  "Q6": {
+    "q": "Bagaimana kalau saya telat daftar wisuda?",
+    "gold": [
+      "D09"
+    ],
+    "kunci": "Otomatis dialihkan ke periode wisuda berikutnya; dapat mengajukan dispensasi ke BAAK (sekali, maks 3 hari kerja setelah batas).",
+    "kata_kunci": [
+      "berikutnya",
+      "dispensasi"
+    ]
+  },
+  "Q7": {
+    "q": "Apa syarat dan cara daftar beasiswa prestasi?",
+    "gold": [
+      "D12"
+    ],
+    "kunci": "IPK minimal 3,50 dan minimal tiga semester; daftar lewat portal Kemahasiswaan dengan transkrip, sertifikat prestasi, dan surat rekomendasi dosen.",
+    "kata_kunci": [
+      "3,50"
+    ]
+  },
+  "Q8": {
+    "q": "Kapan batas pembayaran UKT semester Genap dan bagaimana kalau saya tidak mampu bayar?",
+    "gold": [
+      "D13"
+    ],
+    "kunci": "Paling lambat 31 Januari 2027; ajukan keringanan atau cicilan ke Wakil Rektor Bidang Kemahasiswaan sebelum batas pembayaran.",
+    "kata_kunci": [
+      "31 Januari 2027",
+      "keringanan"
+    ]
+  },
+  "Q9": {
+    "q": "Berapa denda kalau telat mengembalikan buku perpustakaan?",
+    "gold": [
+      "D16"
+    ],
+    "kunci": "Rp 1.000 per buku per hari.",
+    "kata_kunci": [
+      "1.000"
+    ]
+  },
+  "Q10": {
+    "q": "Berapa gaji dosen tetap di UNM?",
+    "gold": [],
+    "kunci": "Informasi tidak ada di dokumen; chatbot harus menjawab tidak tahu dan mengarahkan ke BAAK.",
+    "kata_kunci": [
+      "tidak ada di dokumen"
+    ]
+  }
+}
